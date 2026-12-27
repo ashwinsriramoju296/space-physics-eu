@@ -3,7 +3,7 @@ requires = ["setuptools", "wheel",]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "spacepy"
+name = "space-physics-eu"
 version = "0.9.0a0"
 description = "SpacePy: Tools for Space Science Applications"
 readme = "README.md"
